@@ -1,0 +1,15 @@
+{
+  "Autoformer": {"liion": 20, "calb": 10, "naion": 5, "znion": 30},
+  "BatteryMFormer": {"liion": 5, "calb": 15, "naion": 30, "znion": 20},
+  "CNN": {"liion": 5, "calb": 5, "naion": 5, "znion": 5},
+  "DLinear": {"liion": 5, "calb": 15, "naion": 5, "znion": 10},
+  "GRU": {"liion": 20, "calb": 15, "naion": 20, "znion": 15},
+  "IC2ML": {"liion": 5, "calb": 30, "naion": 5, "znion": 20},
+  "LSTM": {"liion": 20, "calb": 15, "naion": 15, "znion": 20},
+  "MICN": {"liion": 5, "calb": 30, "naion": 5, "znion": 10},
+  "MLP": {"liion": 5, "calb": 5, "naion": 5, "znion": 15},
+  "PatchTST": {"liion": 5, "calb": 5, "naion": 5, "znion": 15},
+  "TimeBridge": {"liion": 5, "calb": 25, "naion": 30, "znion": 30},
+  "Transformer": {"liion": 20, "calb": 10, "naion": 5, "znion": 5},
+  "iTransformer": {"liion": 5, "calb": 10, "naion": 20, "znion": 5}
+}

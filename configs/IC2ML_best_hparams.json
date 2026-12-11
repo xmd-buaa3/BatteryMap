@@ -1,0 +1,19 @@
+{
+  "seq_len": 1,
+  "pred_len": 5000,
+  "early_cycle_threshold": 100,
+  "charge_discharge_length": 300,
+  "d_model": 128,
+  "n_heads": 4,
+  "e_layers": 4,
+  "d_layers": 2,
+  "d_ff": 256,
+  "dropout": 0.2,
+  "activation": "gelu",
+  "batch_size": 64,
+  "train_epochs": 100,
+  "learning_rate": 0.00005,
+  "patience": 5,
+  "context": 100,
+  "horizon": 5000
+}
